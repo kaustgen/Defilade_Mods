@@ -1,0 +1,151 @@
+newmtl 2cf5c4ed-80fd-4695-9a0d-af489c432573
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/m1128_mgs_body_c_us_camo_modern_green.jpg
+map_Ks textures/m1128_mgs_body_n_s.jpg
+map_normal textures/m1128_mgs_body_n.jpg
+map_ao textures/m1128_mgs_body_ao.jpg
+
+newmtl 78636d32-cca0-48fa-9058-c1087ca932b5
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/net_round_a_c.jpg
+map_Ks textures/net_round_a_n_s.jpg
+map_normal textures/net_round_a_n.jpg
+map_ao textures/net_round_a_ao.jpg
+map_d textures/net_round_a_c_a.png
+
+newmtl 30c09de9-402e-45aa-ba88-2ccad59c49ff
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/net_f_c.jpg
+map_Ks textures/net_f_n_s.jpg
+map_normal textures/net_f_n.jpg
+map_ao textures/net_f_ao.jpg
+map_d textures/net_f_c_a.png
+
+newmtl 1f6a334f-eb4b-48bc-bcbe-b0bd6b54baf7
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/m1128_mgs_turret_c_us_camo_modern_green.jpg
+map_Ks textures/m1128_mgs_turret_n_s.jpg
+map_normal textures/m1128_mgs_turret_n.jpg
+map_ao textures/m1128_mgs_turret_ao.jpg
+
+newmtl 1eb19a25-67a8-407a-9372-bae581860faf
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 255
+Ke 0.000 0.000 0.000
+d 1
+map_Kd textures/us_turret_glass_c.jpg
+map_d textures/us_turret_glass_c_a.png
+
+newmtl 9fcfe4ae-5538-4c49-9cf3-c26af5a23044
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/mg_browning_m2hb_ammo_c.jpg
+map_Ks textures/mg_browning_m2hb_ammo_n_s.jpg
+map_normal textures/mg_browning_m2hb_ammo_n.jpg
+map_ao textures/mg_browning_m2hb_ammo_ao.jpg
+map_d textures/mg_browning_m2hb_ammo_c_a.png
+
+newmtl e8d2646d-5e2d-4b9c-9aca-cba334d0d757
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/mg_browning_m2hb_c.jpg
+map_Ks textures/mg_browning_m2hb_n_s.jpg
+map_normal textures/mg_browning_m2hb_n.jpg
+map_ao textures/mg_browning_m2hb_ao.jpg
+map_d textures/mg_browning_m2hb_c_a.png
+
+newmtl 03ad204b-9c04-43e8-8b86-9d1fa7419da7
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/m1128_mgs_gun_c_us_camo_modern_green.jpg
+map_Ks textures/m1128_mgs_gun_n_s.jpg
+map_normal textures/m1128_mgs_gun_n.jpg
+map_ao textures/m1128_mgs_gun_ao.jpg
+
+newmtl 4db507e8-0a7e-4697-b55b-5c0652ff3976
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/rifled_barrel_a_c.jpg
+map_Ks textures/rifled_barrel_a_n_s.jpg
+map_normal textures/rifled_barrel_a_n_n.jpg
+map_ao textures/rifled_barrel_a_n_ao.jpg
+
+newmtl cbb718ee-ac70-45b8-89c9-75b832999556
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/mg_m240_c_mg_m240_c.jpg
+map_Ks textures/mg_m240_n_s.jpg
+map_normal textures/mg_m240_n.jpg
+map_ao textures/mg_m240_ao.jpg
+
+newmtl e1df7988-f430-4b3e-a07e-09c92a8500fe
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n_n.jpg
+map_ao textures/headlight_glass_n_ao.jpg
+
+newmtl 2aa0ee13-dea7-4436-a09d-75272658b6e0
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.1
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n.jpg
+map_d textures/headlight_glass_c_a.png
+
+newmtl 559a5c28-4329-4e9e-ad4b-c88fc828f28f
+Kd 0.078 0.000 0.000
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 1
+
+newmtl 9b6d03a7-9912-42e0-b746-03e84b73ead9
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/m1128_mgs_armor_c_us_camo_modern_green.jpg
+map_Ks textures/m1128_mgs_armor_n_s.jpg
+map_normal textures/m1128_mgs_armor_n.jpg
+map_ao textures/m1128_mgs_armor_ao.jpg
+
+newmtl 1a6ab9ec-32e7-4796-80a8-17c4ea429614
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/m1128_mgs_body_c_us_camo_modern_green.jpg
+map_Ks textures/m1128_mgs_body_n_s.jpg
+map_normal textures/m1128_mgs_body_n.jpg
+map_ao textures/m1128_mgs_body_ao.jpg
+

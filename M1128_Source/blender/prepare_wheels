@@ -1,0 +1,29 @@
+import bpy
+
+wheels = [
+    obj for obj in bpy.context.scene.objects
+    if obj.type == 'MESH'
+    and obj.name.startswith("vehicle#wheel_")
+]
+
+assert len(wheels) == 8, f"Found {len(wheels)} wheel meshes"
+
+bpy.ops.object.select_all(action='DESELECT')
+
+for wheel in wheels:
+    wheel.select_set(True)
+
+bpy.context.view_layer.objects.active = wheels[0]
+
+assert set(bpy.context.selected_objects) == set(wheels)
+
+bpy.ops.object.origin_set(
+    type='ORIGIN_GEOMETRY',
+    center='BOUNDS'
+)
+
+bpy.context.scene.tool_settings.transform_pivot_point = (
+    'INDIVIDUAL_ORIGINS'
+)
+
+print(f"Prepared {len(wheels)} wheel meshes.")
